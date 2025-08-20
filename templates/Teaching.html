@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: maroon;
+            color: gold;
+            font-family: Arial, sans-serif;
+        }
+        .sidebar {
+            background-color: gold;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .sidebar button {
+            background: none;
+            border: none;
+            font-size: 18px;
+            font-weight: bold;
+            color: maroon;
+            cursor: pointer;
+            display: block;
+            width: 100%;
+            text-align: left;
+            padding: 10px;
+        }
+        .sidebar button:hover {
+            color: white;
+        }
+        .content {
+            display: none;
+            padding: 20px;
+            border: 2px solid gold;
+            background-color: maroon;
+            border-radius: 10px;
+        }
+        .content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <p></p><h4><b>1.Physical Teaching of the Body:</b></h4> Bharatanatyam has a structured way of training the dancer's body. 
+    This includes:<br>
+  - Adavus (basic steps and movements)<br>
+  - Mudras (hand gestures)<br>
+  - Postures & Body Alignments (like Araimandi, the half-sitting posture)<br>
+  - Abhinaya (expressions)<br>
+  - Nritta (pure dance movements)<br>
+  - Nritya (expressive dance)<br><br>
+  
+  <img src="{{ url_for('static', filename='images/MD.jpg') }}" alt="MD.jpg" width="100%" height="00"> 
+  <img src="{{ url_for('static', filename='images/HD.jpg') }}" alt="HD.jpg" width="250" height="300">
+  <img src="{{ url_for('static', filename='images/SD.jpg') }}" alt="SD.jpg" width="250" height="300"> 
+  <img src="{{ url_for('static', filename='images/NT.jpg') }}" alt="NT.jpg" width="205" height="300">
+
+  <div class="content active">
+      <h4><b>2. One-Hand Mudras and two-Hand Mudras:</b></h4>
+<br>
+<img src="{{ url_for('static', filename='images/C.jpg') }}" alt="C.jpg" width="205" height="300">
+ <img src="{{ url_for('static', filename='images/C1.jpg') }}" alt="C1.jpg" width="205" height="300">
+ <img src="{{ url_for('static', filename='images/C2.jpg') }}" alt="C2.jpg" width="205" height="300">
+ <img src="{{ url_for('static', filename='images/C3.jpg') }}" alt="C3.jpg" width="205" height="300">
+  </div>
+</body>
+</html>

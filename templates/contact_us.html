@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    body {
+      background-color: maroon;
+      color: gold;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    h2 {
+      color: gold;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      border: 2px solid gold;
+      border-radius: 5px;
+      background-color: #5c0000;
+      color: gold;
+    }
+    button {
+      background-color: gold;
+      color: maroon;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: white;
+      color: maroon;
+    }
+    .info-bar {
+      display: flex;
+      align-items: center;
+      margin: 10px 0;
+      font-size: 18px;
+    }
+    .info-bar i {
+      margin-right: 10px;
+      color: gold;
+    }
+    .social-bar {
+      margin-top: 20px;
+    }
+    .social-bar a {
+      margin-right: 15px;
+      color: gold;
+      font-size: 24px;
+      text-decoration: none;
+    }
+    .social-bar a:hover {
+      color: white;
+    }
+    .logo {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .logo img {
+      width: 150px;
+      height: auto;
+      border-radius: 10px;
+      border: 2px solid gold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">
+    <img src="{{ url_for('static', filename='images/logo.jpg') }}" alt="logo.jpg" width="205" height="300">
+  </div>
+
+  <h2>Contact Us</h2>
+
+  <div class="info-bar"><i class="fas fa-envelope"></i> akshata15bhandari@gmail.com</div>
+  <div class="info-bar"><i class="fas fa-phone-alt"></i> +91 8888301505</div>
+  <div class="info-bar"><i class="fas fa-map-marker-alt"></i> Ratnaprabha Pre Primary School, Ekta Nagar</div>
+
+  <!-- ✅ ONLY ONE FORM, with id -->
+  <form id="contactForm" action="/contact_us" , method="post">
+    <label for="name">Your Name:</label>
+    <input type="text" id="name" name="name" placeholder="name" required>
+
+    <label for="email">Your Email:</label>
+    <input type="email" id="email" name="email" placeholder="email" required>
+
+    <label for="message">Your Message:</label>
+    <textarea id="message" name="message" placeholder="message" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+  <div class="social-bar">
+    <div class="info-bar">
+      <i class="fab fa-instagram"></i>
+      <a href="https://www.instagram.com/kaladarshini_academy" target="_blank" style="color: gold; text-decoration: none;">
+        @kaladarshini_academy
+      </a>
+    </div>
+  </div>
+
+  <!-- ✅ FUNCTIONAL SCRIPT -->
+  <!-- <script>
+    document.getElementById("contactForm").addEventListener("submit", function (event) {
+      event.preventDefault(); // prevent actual form submission
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      if (!name || !email || !message) {
+        alert("Please fill in all the fields.");
+        return;
+      }
+
+      alert("Thank you, " + name + "! Your message has been sent.");
+
+      // Clear the form
+      document.getElementById("contactForm").reset();
+    });
+  </script> -->
+
+</body>
+</html>
